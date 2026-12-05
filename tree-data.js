@@ -1280,6 +1280,19 @@ const GEN = {
               "11 November 1858 and was widowed when he died in 1896.",
             siblings: [
               {
+                name: "Anastacio Pacheco",
+                life: "b. 1835",
+                evidence: "Record-supported",
+                note:
+                  "Francisca's brother. Baptized at Calumpit on 27 December 1835, three days old, " +
+                  "legitimate son of D. Pedro Pacheco and Dª Reymunda Josef; godfather Manuel " +
+                  "Xavier, married; priest Fr. Alexandro Pasqual, coadjutor.",
+                links: [
+                  { label: "Baptism, 1835 (scan)", url: "docs/anastacio-pacheco-baptism-1835.png" },
+                  { label: "Baptism, 1835 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMN-6NH3?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A66X7-MP45&action=view&cc=2861657&lang=en&groupId=M9L8-VM6" }
+                ]
+              },
+              {
                 name: "Jose Pacheco",
                 evidence: "Record-supported",
                 url: "docs/pacheco-jose-marriage-1848-names-pedro-raymunda.jpg",
@@ -1337,6 +1350,7 @@ const GEN = {
                 "1858 marriage.",
               links: [
                 { label: "Son Jose Pacheco's marriage, 1848 — names Pedro & Raymunda (scan)", url: "docs/pacheco-jose-marriage-1848-names-pedro-raymunda.jpg" },
+                { label: "Son Anastacio's baptism, 1835 (scan)", url: "docs/anastacio-pacheco-baptism-1835.png" },
                 { label: "Daughter Maria Pacheco's baptism, 1840 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMN-6NDL?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A66XQ-166R&action=view&lang=en&groupId=M9L8-J2C" }
               ]
             },
@@ -1369,23 +1383,178 @@ const GEN = {
             { label: "Death record, 1928 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/1:1:WFPD-TZ6Z?lang=en&cid=fs_copy" },
             { label: "Daughter Feliza's baptism, 1892 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/1:1:66XF-V455?lang=en&cid=fs_copy" }
           ],
+          siblings: [
+            {
+              name: "Valentín San Pedro",
+              life: "b. 1865",
+              evidence: "Possible lead requiring verification",
+              note:
+                "Baptized at Pulilan on 4 November 1865, two days old, son of Miguel San Pedro and " +
+                "Simona Esguerra, of the gremio de naturales, barangay of D. Luis Moraleli(?); " +
+                "godfather José San Pedro. The mother's surname is plainly \"Esguerra,\" not " +
+                "Echavaria, so whether he is Felipa's brother is not proven.",
+              links: [
+                { label: "Baptism, 1865 (scan)", url: "docs/valentin-san-pedro-baptism-1865.png" },
+                { label: "Baptism, 1865 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMF-YQ3C-Z" }
+              ]
+            },
+            {
+              name: "María San Pedro",
+              evidence: "Record-supported",
+              note:
+                "Felipa's sister; she married Pedro Bernardo. Their sons Modesto (baptized at " +
+                "Pulilan 19 June 1881, four days old) and Patricio (21 March 1897, five days old; " +
+                "godfather Florencio Tiangco) both name Miguel S. Pedro and Simona Echivarrea as " +
+                "maternal grandparents, and Juan Bernardo and Narcisa Gregorio as paternal.",
+              links: [
+                { label: "Son Modesto's baptism, 1881 (scan)", url: "docs/modesto-bernardo-baptism-1881.png" },
+                { label: "Son Modesto's baptism, 1881 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMN-33Q7-F" },
+                { label: "Son Patricio's baptism, 1897 (scan)", url: "docs/patricio-bernardo-baptism-1897.png" },
+                { label: "Son Patricio's baptism, 1897 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMN-MSHC-W" }
+              ]
+            },
+            {
+              name: "Pedro San Pedro",
+              evidence: "Record-supported",
+              note:
+                "Felipa's brother; he married Maxima Malance. Their son Florencio was baptized at " +
+                "Pulilan on 24 February 1897, two days old; the entry names Miguel S. Pedro and " +
+                "Simona Echivarea as paternal grandparents and Gregorio Malance and Agueda " +
+                "Esguerra as maternal; godfather Epifanio Santos.",
+              links: [
+                { label: "Son Florencio's baptism, 1897 (scan)", url: "docs/florencio-pedro-baptism-1897.png" },
+                { label: "Son Florencio's baptism, 1897 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMN-MSH5-4" }
+              ]
+            },
+            {
+              name: "Teodoro San Pedro",
+              evidence: "Record-supported",
+              note:
+                "Felipa's brother; he married Jacoba Espino. Their daughter Regina was baptized at " +
+                "Pulilan on 13 January 1897, three days old; the entry names Miguel S. Pedro and " +
+                "Simona Echivarea as paternal grandparents; godmother Cipriana Valenzuela. A note " +
+                "in its margin records Regina's marriage in the same parish on 8 October 1916.",
+              links: [
+                { label: "Daughter Regina's baptism, 1897 (scan)", url: "docs/regina-san-pedro-baptism-1897.png" },
+                { label: "Daughter Regina's baptism, 1897 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMN-MSH5-3" }
+              ]
+            },
+            {
+              name: "Martina San Pedro",
+              life: "b. 1878",
+              evidence: "Record-supported",
+              note:
+                "Felipa's sister. Baptized at Pulilan on 30 January 1878, four days old, " +
+                "legitimate daughter of Miguel S. Pedro and Simona Echivarea, indios, of barangay " +
+                "No. 44 of D. Mauricio S. Pedro; the entry names all four grandparents (see " +
+                "Miguel's and Simeona's cards); godmother Atanasia García of Quingua.",
+              links: [
+                { label: "Baptism, 1878 (scan)", url: "docs/martina-san-pedro-baptism-1878.png" },
+                { label: "Baptism, 1878 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMN-33QL-T" }
+              ]
+            }
+          ],
           father: {
             name: "Miguel S. Pedro",
+            place: "Pulilan, Bulacan",
             sex: "m",
             relation: "3rd great-grandfather",
             evidence: "Record-supported",
             notes:
-              "Named (with Simeona Echavaria) as Felipa's parents — Engracia's maternal " +
-              "grandparents — in Engracia's 1904 baptism."
+              "Of Pulilan. Named (with Simeona Echavaria) as Felipa's parents — Engracia's " +
+              "maternal grandparents — in Engracia's 1904 baptism, and as father or grandfather " +
+              "in the Pulilan baptisms of his children and grandchildren, 1865–1897. His " +
+              "daughter Martina's 1878 baptism names his parents as Eduardo S. Pedro and " +
+              "Silvestra de Guzmán.",
+            siblings: [
+              {
+                name: "María de San Pedro",
+                life: "b. 1844",
+                evidence: "Record-supported",
+                note:
+                  "Miguel's sister. Baptized at Pulilan on 6 November 1844, three days old, " +
+                  "legitimate daughter of Eduardo de S. Pedro and Silvestra de Guzmán, of the " +
+                  "gremio de naturales. She married Raymundo Buenaceso; their daughter Carolina, " +
+                  "baptized at Pulilan on 3 April 1873, names Eduardo San Pedro and Silvestra de " +
+                  "Guzmán as her maternal grandparents.",
+                links: [
+                  { label: "Baptism, 1844 (scan)", url: "docs/maria-san-pedro-baptism-1844.png" },
+                  { label: "Daughter Carolina's baptism, 1873 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMN-33QQ-8" }
+                ]
+              }
+            ],
+            links: [
+              { label: "Daughter Martina's baptism, 1878 — names his parents (scan)", url: "docs/martina-san-pedro-baptism-1878.png" }
+            ],
+            father: {
+              name: "Eduardo San Pedro",
+              place: "Pulilan, Bulacan",
+              sex: "m",
+              relation: "4th great-grandfather",
+              evidence: "Record-supported",
+              notes:
+                "Also written Eduardo de S. Pedro. Named as Miguel's father — the paternal " +
+                "grandfather — in Martina's 1878 Pulilan baptism, and as the father in his " +
+                "daughter María's 1844 baptism. His own baptism has not been identified.",
+              links: [
+                { label: "Granddaughter Martina's baptism, 1878 (scan)", url: "docs/martina-san-pedro-baptism-1878.png" },
+                { label: "Daughter María's baptism, 1844 (scan)", url: "docs/maria-san-pedro-baptism-1844.png" }
+              ]
+            },
+            mother: {
+              name: "Silvestra de Guzmán",
+              place: "Pulilan, Bulacan",
+              sex: "f",
+              relation: "4th great-grandmother",
+              evidence: "Record-supported",
+              notes:
+                "Named as Miguel's mother in Martina's 1878 Pulilan baptism, and as the mother in " +
+                "her daughter María's 1844 baptism.",
+              links: [
+                { label: "Granddaughter Martina's baptism, 1878 (scan)", url: "docs/martina-san-pedro-baptism-1878.png" },
+                { label: "Daughter María's baptism, 1844 (scan)", url: "docs/maria-san-pedro-baptism-1844.png" }
+              ]
+            }
           },
           mother: {
             name: "Simeona Echavaria",
+            place: "Pulilan, Bulacan",
             sex: "f",
             relation: "3rd great-grandmother",
             evidence: "Record-supported",
             notes:
               "Named (with Miguel S. Pedro) as Felipa's mother — Engracia's maternal grandmother " +
-              "— in Engracia's 1904 baptism."
+              "— in Engracia's 1904 baptism. Her surname is spelled differently almost every " +
+              "time: Echavaria, Echavarria, Echivarea, Echivarrea. Martina's 1878 baptism names " +
+              "her parents as Feliciano Echivarea and Dominga Galicia.",
+            links: [
+              { label: "Daughter Martina's baptism, 1878 — names her parents (scan)", url: "docs/martina-san-pedro-baptism-1878.png" }
+            ],
+            father: {
+              name: "Feliciano Echivarea",
+              place: "Pulilan, Bulacan",
+              sex: "m",
+              relation: "4th great-grandfather",
+              evidence: "Record-supported",
+              notes:
+                "Named as Simeona's father — the maternal grandfather — in his granddaughter " +
+                "Martina's 1878 Pulilan baptism.",
+              links: [
+                { label: "Granddaughter Martina's baptism, 1878 (scan)", url: "docs/martina-san-pedro-baptism-1878.png" }
+              ]
+            },
+            mother: {
+              name: "Dominga Galicia",
+              place: "Pulilan, Bulacan",
+              sex: "f",
+              relation: "4th great-grandmother",
+              evidence: "Record-supported",
+              notes:
+                "Named as Simeona's mother in her granddaughter Martina's 1878 Pulilan baptism.",
+              links: [
+                { label: "Granddaughter Martina's baptism, 1878 (scan)", url: "docs/martina-san-pedro-baptism-1878.png" }
+              ]
+            }
           }
         }
       }
@@ -2574,7 +2743,22 @@ const PAOLO = {
       siblings: [
         { name: "Marcial Umali Pineda", life: "1911–1967", pid: "PSDZ-JHW" },
         { name: "Manuel Pineda", life: "b. 1911", pid: "PSDL-87H" },
-        { name: "Blanca Pineda", life: "b. 1913", pid: "PSZP-74J" }
+        { name: "Blanca Pineda", life: "b. 1913", pid: "PSZP-74J" },
+        {
+          name: "Gloria Pineda",
+          life: "b. 1914",
+          evidence: "Record-supported",
+          note:
+            "Lolita's older sister. Baptized at Santa Ana, Pampanga, on 25 December 1914, " +
+            "fourteen days old (born about 11 December 1914), legitimate daughter of Narciso " +
+            "Pineda and Leonarda Umali, \"filipinos, de este\"; paternal grandparents Lucas " +
+            "Pineda and Filomena Dizon, maternal grandparents Benito Umali and María " +
+            "Cabigting(o); godmother Rufina Pineda, married, of the town.",
+          links: [
+            { label: "Baptism, 1914 (scan)", url: "docs/gloria-pineda-baptism-1914.png" },
+            { label: "Baptism, 1914 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMN-6HHG?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A6JG8-RWY2&action=view&cc=2861657&lang=en&groupId=M9LD-P47" }
+          ]
+        }
       ],
       records: [
         {
@@ -2624,8 +2808,11 @@ const PAOLO = {
           "Lolita's father. Named as Narciso Pineda in her 1916 Apalit baptism and her 1935 " +
           "marriage contract, both of which name Leonarda Umali as her mother. His middle " +
           "name, Dicon, and his dates (1889–1978) come from the family tree and have not yet " +
-          "been matched to a record; Lolita's grave marker calls him Narciso S. Pineda.",
+          "been matched to a record; Lolita's grave marker calls him Narciso S. Pineda. His " +
+          "daughter Gloria's 1914 Santa Ana baptism names his parents as Lucas Pineda and " +
+          "Filomena Dizon.",
         links: [
+          { label: "Daughter Gloria's baptism, 1914 — names his parents (scan)", url: "docs/gloria-pineda-baptism-1914.png" },
           { label: "Daughter Lolita's baptism, 1916 (scan)", url: "docs/lolita-pineda-baptism-1916.png" },
           { label: "Daughter Lolita's marriage contract, 1935 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/1:1:8BNH-W1N2?lang=en" }
         ],
@@ -2635,6 +2822,7 @@ const PAOLO = {
           born: "1873",
           sex: "m",
           relation: "2nd great-grandfather",
+          evidence: "Record-supported",
           notes:
             "Born about 14 October 1873 in Cabiao, Nueva Ecija, and baptized there on 19 " +
             "October 1873, five days old. A hijo natural (born out of wedlock) of " +
@@ -2735,7 +2923,18 @@ const PAOLO = {
             }
           }
         },
-        mother: { name: "Filomena Dizon", sex: "f", relation: "2nd great-grandmother" }
+        mother: {
+          name: "Filomena Dizon",
+          sex: "f",
+          relation: "2nd great-grandmother",
+          evidence: "Record-supported",
+          notes:
+            "Named with Lucas Pineda as Narciso's parents — the paternal grandparents — in her " +
+            "granddaughter Gloria's 1914 Santa Ana baptism.",
+          links: [
+            { label: "Granddaughter Gloria's baptism, 1914 (scan)", url: "docs/gloria-pineda-baptism-1914.png" }
+          ]
+        }
       },
       mother: {
         name: "Leonarda Umali",
@@ -3166,10 +3365,12 @@ const PAOLO = {
               evidence: "Record-supported",
               notes:
                 "Named as D. Leon Ver de la Cruz, father of both Candido and Petroniano, in " +
-                "their marriages at Bacarra on 28 July 1856.",
+                "their marriages at Bacarra on 28 July 1856. A Bacarra barangay was still named " +
+                "for him in October 1870, in the baptism of Marcos Rivera.",
               links: [
                 { label: "Son Candido's marriage, 1856 — FamilySearch", url: "https://www.familysearch.org/ark:/61903/1:1:XWMB-8HCT" },
-                { label: "Sons' marriages, 28 July 1856 (scan)", url: "docs/ver-albano-marriages-1856.jpg" }
+                { label: "Sons' marriages, 28 July 1856 (scan)", url: "docs/ver-albano-marriages-1856.jpg" },
+                { label: "His barangay in a Bacarra baptism, 1870 (scan)", url: "docs/marcos-rivera-baptism-1870-leon-ver.png" }
               ]
             },
             mother: {
